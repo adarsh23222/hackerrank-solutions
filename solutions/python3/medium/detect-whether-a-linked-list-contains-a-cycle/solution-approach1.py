@@ -6,7 +6,7 @@
 # Platform    HackerRank
 # Language    python3
 # Status      Accepted
-# Submitted   2026-07-27, 11:50 a.m.
+# Submitted   2026-07-27, 11:52 a.m.
 # ──────────────────────────────────────────────────
 
 
